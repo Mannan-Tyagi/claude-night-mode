@@ -1,0 +1,13 @@
+{
+  "name": "night-mode-marketplace",
+  "owner": {
+    "name": "Mannan-Tyagi"
+  },
+  "plugins": [
+    {
+      "name": "night-mode",
+      "source": "./",
+      "description": "Moon button: Claude Code works overnight and resumes after the limit resets."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "night-mode",
+  "version": "0.1.0",
+  "description": "Moon button: Claude Code keeps working unattended while you sleep, resumes after the usage limit resets, and hands you a morning report.",
+  "license": "MIT",
+  "keywords": [
+    "autonomous",
+    "overnight",
+    "loop",
+    "usage-limit"
+  ],
+  "types": "./types/index.d.ts"
+}
