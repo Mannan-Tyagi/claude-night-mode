@@ -9,5 +9,7 @@
     "loop",
     "usage-limit"
   ],
-  "types": "./types/index.d.ts"
+  "types": "./types/index.d.ts",
+  "repository": "https://github.com/Mannan-Tyagi/claude-night-mode",
+  "homepage": "https://github.com/Mannan-Tyagi/claude-night-mode"
 }
